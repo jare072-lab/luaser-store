@@ -21,7 +21,7 @@ export default function CorteLaserMonterreyPage() {
     <Landing
       ruta="/corte-laser-monterrey"
       breadcrumbNombre="Corte láser en Monterrey"
-      eyebrow="Taller propio en Apodaca, N.L. · láser CO2 de 130 × 90 cm"
+      eyebrow="Taller propio en Guadalupe, N.L. · láser CO2 de 130 × 90 cm"
       h1="Corte y grabado láser en Monterrey"
       intro="Maquilamos tu diseño en acrílico, MDF, madera, cuero, cartón y otros materiales no metálicos. Desde una pieza de prueba hasta producción de miles, con el mismo acabado. Mándanos tu archivo o una foto con medidas y te cotizamos el mismo día hábil."
       bullets={[
@@ -84,7 +84,7 @@ export default function CorteLaserMonterreyPage() {
         },
         {
           q: "¿Dónde están y cómo entregan?",
-          a: "El taller está en Apodaca, N.L. No atendemos público en el local: entregamos a domicilio en Monterrey, San Pedro, San Nicolás, Guadalupe, Apodaca, Escobedo, Santa Catarina, García y Juárez, y enviamos por paquetería a todo México.",
+          a: "El taller está en Río Sena 253, Col. Jardines del Río, Guadalupe, N.L., de lunes a viernes de 9 a 6 y sábado de 9 a 2; avísanos por WhatsApp antes de venir. También entregamos a domicilio en Monterrey, San Pedro, San Nicolás, Guadalupe, Apodaca, Escobedo, Santa Catarina, García y Juárez, y enviamos por paquetería a todo México.",
         },
       ]}
       mensajeWhatsApp="Hola Luaser, quiero cotizar un corte láser. Te mando mi archivo."
@@ -99,7 +99,7 @@ export default function CorteLaserMonterreyPage() {
             telephone: "+52 81 3109 2383",
             email: "contacto@luaser.mx",
             url: SITE_URL,
-            address: { "@type": "PostalAddress", addressLocality: "Apodaca", addressRegion: "Nuevo León", addressCountry: "MX" },
+            address: { "@type": "PostalAddress", streetAddress: "Río Sena 253, Col. Jardines del Río", addressLocality: "Guadalupe", addressRegion: "Nuevo León", postalCode: "67115", addressCountry: "MX" },
           },
           areaServed: ["Monterrey", "San Pedro Garza García", "San Nicolás de los Garza", "Guadalupe", "Apodaca", "Escobedo", "Santa Catarina", "García", "Juárez"].map(
             (name) => ({ "@type": "City", name })

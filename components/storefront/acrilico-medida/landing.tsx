@@ -148,8 +148,10 @@ export async function AcrilicoMedidaLanding({ enMonterrey }: Props) {
       priceRange: "$$",
       address: {
         "@type": "PostalAddress",
-        addressLocality: "Apodaca",
+        streetAddress: "Río Sena 253, Col. Jardines del Río",
+        addressLocality: "Guadalupe",
         addressRegion: "Nuevo León",
+        postalCode: "67115",
         addressCountry: "MX",
       },
       areaServed: enMonterrey
