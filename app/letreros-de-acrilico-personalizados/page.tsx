@@ -58,7 +58,7 @@ export default function LetrerosAcrilicoPage() {
         {
           h2: "Letreros de acrílico en Monterrey y envíos a todo México",
           parrafos: [
-            "El taller está en Apodaca, N.L. En Monterrey y su área metropolitana entregamos a domicilio; al resto del país enviamos por paquetería con la pieza protegida con película y esquineros.",
+            "El taller está en Guadalupe, N.L. (Río Sena 253, Col. Jardines del Río). En Monterrey y su área metropolitana entregamos a domicilio; al resto del país enviamos por paquetería con la pieza protegida con película y esquineros.",
           ],
         },
       ]}
