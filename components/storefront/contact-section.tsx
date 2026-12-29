@@ -20,7 +20,7 @@ export function ContactSection() {
           </h2>
           <p className="mt-5 max-w-md font-body text-graystone-100">
             Cortamos y grabamos a láser en acrílico, MDF y más materiales desde nuestro taller en
-            Apodaca. Escríbenos tu idea o manda tu diseño y te respondemos con precio y tiempos de
+            Guadalupe, N.L. Escríbenos tu idea o manda tu diseño y te respondemos con precio y tiempos de
             entrega.
           </p>
 
@@ -54,7 +54,7 @@ export function ContactSection() {
           </div>
 
           <p className="mt-6 font-body text-xs uppercase tracking-wide text-graystone-500">
-            L-S 9-19H · APODACA, N.L.
+            L-V 9-18H · SÁB 9-14H · GUADALUPE, N.L.
           </p>
         </div>
 
@@ -64,17 +64,30 @@ export function ContactSection() {
             Nos encontramos en:
           </p>
           <p className="mt-3 font-body text-graystone-100">
-            Calle Santa Ana #348, Colonia Santa Fe
+            Río Sena 253, Col. Jardines del Río
             <br />
-            Apodaca, N.L., CP. 66648
+            Guadalupe, N.L., C.P. 67115
           </p>
+          <p className="mt-2 font-body text-sm text-graystone-500">
+            Lunes a viernes de 9 a 6 · sábado de 9 a 2
+          </p>
+          <div className="mt-5 overflow-hidden rounded-xl border border-ink-border">
+            <iframe
+              title="Mapa: Luaser en Río Sena 253, Jardines del Río, Guadalupe, N.L."
+              src="https://www.google.com/maps?q=R%C3%ADo%20Sena%20253%2C%20Jardines%20del%20R%C3%ADo%2C%2067115%20Guadalupe%2C%20N.L.&z=16&output=embed"
+              className="block h-72 w-full border-0"
+              loading="lazy"
+              referrerPolicy="no-referrer-when-downgrade"
+              allowFullScreen
+            />
+          </div>
           <a
-            href="https://www.google.com/maps/search/?api=1&query=Calle+Santa+Ana+348%2C+Colonia+Santa+Fe%2C+Apodaca%2C+N.L.%2C+66648"
+            href="https://www.google.com/maps/search/?api=1&query=R%C3%ADo%20Sena%20253%2C%20Jardines%20del%20R%C3%ADo%2C%2067115%20Guadalupe%2C%20N.L."
             target="_blank"
             rel="noopener noreferrer"
             className="mt-4 inline-block font-body text-sm text-gold hover:text-gold-bright transition-colors"
           >
-            Ver en Google Maps →
+            Cómo llegar en Google Maps →
           </a>
         </div>
       </div>

@@ -73,11 +73,14 @@ const negocioJsonLd = {
   priceRange: "$",
   address: {
     "@type": "PostalAddress",
-    addressLocality: "Apodaca",
+    streetAddress: "Río Sena 253, Col. Jardines del Río",
+    addressLocality: "Guadalupe",
     addressRegion: "Nuevo León",
-    postalCode: "66648",
+    postalCode: "67115",
     addressCountry: "MX",
   },
+  geo: { "@type": "GeoCoordinates", latitude: 25.6963, longitude: -100.1847 },
+  hasMap: "https://www.google.com/maps/search/?api=1&query=R%C3%ADo%20Sena%20253%2C%20Jardines%20del%20R%C3%ADo%2C%2067115%20Guadalupe%2C%20N.L.",
   areaServed: [
     { "@type": "City", name: "Monterrey" },
     { "@type": "State", name: "Nuevo León" },

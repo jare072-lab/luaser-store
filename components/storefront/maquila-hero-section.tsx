@@ -34,7 +34,7 @@ export function MaquilaHeroSection() {
         <span
           className="absolute right-7 top-6 inline-flex items-center gap-1.5 rounded-full border border-gold/35 bg-ink/55 px-3.5 py-1.5 font-body text-[11px] font-semibold text-bone backdrop-blur-md animate-badge-float motion-reduce:animate-none"
         >
-          Taller propio en Apodaca, N.L.
+          Taller propio en Guadalupe, N.L.
         </span>
 
         {/* Main pitch */}

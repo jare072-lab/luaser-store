@@ -201,7 +201,7 @@ export async function Landing(props: LandingProps) {
         <div className="mt-12 rounded-2xl border border-gold/40 bg-gold/10 p-6 sm:p-8">
           <p className="font-display text-xl text-bone">¿Tienes un diseño o una idea distinta?</p>
           <p className="mt-2 font-body text-graystone-100">
-            Mándanos medidas, foto o logo y te cotizamos el mismo día hábil. Taller propio en Apodaca, N.L.
+            Mándanos medidas, foto o logo y te cotizamos el mismo día hábil. Taller propio en Guadalupe, N.L.
           </p>
           <a
             href={whatsapp}
